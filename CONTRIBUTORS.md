@@ -25,6 +25,7 @@ Halaman ini mencatat seluruh peserta yang telah berhasil menyelesaikan tugas dan
 | 9 | ZAIDAN SALMAN FIRDAUS | [@salmannfirdausss](https://github.com/salmannfirdausss) | [submissions/10125301_Zaidan_Salman_Firdaus.md](submissions/10125301_Zaidan_Salman_Firdaus.md) | Verified |
 | 10 | Ariel Ponseka | [@imrealll](https://github.com/imrealll) | [submissions/10125040_Ariel_Ponseka.md](submissions/10125040_Ariel_Ponseka.md) | Verified |
 | 11 | Bagas Julian Hadgani Suty Prakoso | [@bagasjuliannn](https://github.com/bagasjuliannn) | [submissions/240611054_Bagas_Julian_Hadgani_Suty_Prakoso.md](submissions/240611054_Bagas_Julian_Hadgani_Suty_Prakoso.md) | Verified |
+| 12 | Muhammad Rizki Prasetya Adhyarahman | [@mykito09 https://github.com/mykito09](https://github.com/mykito09 https://github.com/mykito09) | [submissions/10126268_Muhammad_Rizki_Prasetya_Adhyarahman.md](submissions/10126268_Muhammad_Rizki_Prasetya_Adhyarahman.md) | Verified |
 
 ---
 
